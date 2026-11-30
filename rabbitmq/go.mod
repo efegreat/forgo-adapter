@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/efegreat/forgo v1.1.2
-	github.com/rabbitmq/amqp091-go v1.16.0
+	github.com/rabbitmq/amqp091-go v1.17.0
 )
 
 require (
