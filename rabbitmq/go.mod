@@ -3,7 +3,7 @@ module github.com/efegreat/forgo-adapter/rabbitmq
 go 1.27
 
 require (
-	github.com/efegreat/forgo v1.0.0
+	github.com/efegreat/forgo v1.1.1
 	github.com/rabbitmq/amqp091-go v1.16.0
 )
 
